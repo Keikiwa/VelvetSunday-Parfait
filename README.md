@@ -1,5 +1,7 @@
 # Velvet Sunday™ · 这个网页可以吃！
 
+我最初发给 GPT-6.3 的完整提示词见 [prompt.txt](./prompt.txt)。
+
 [![GPT-6.3 × Velvet Sunday：这个网页可以吃！](./Velvet%20Sunday%20-%20Cover.jpg)](./Velvet%20Sunday.mp4)
 
 **[下载离线网页](https://github.com/Keikiwa/VelvetSunday-Parfait/raw/refs/heads/main/Velvet%20Sunday.html) · [观看 40 秒演示](./Velvet%20Sunday.mp4) · [查看 4K 封面](./Velvet%20Sunday%20-%20Cover.jpg)**
